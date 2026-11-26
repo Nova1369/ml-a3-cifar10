@@ -1,0 +1,12 @@
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+code & dims & PSNR & lin.~val & lin.~test & $k$NN test \\
+\midrule
+AE-64 & 64 & 21.05 & 36.6 & 36.5 & 38.8 \\
+AE-256 & 256 & 25.70 & 41.7 & 42.3 & 32.0 \\
+AE-1024 & 1024 & 26.50 & 51.9 & 52.0 & 34.3 \\
+DAE-1024 & 1024 & 24.16 & 54.5 & 54.0 & 40.9 \\
+random enc. & 1024 & -- & 45.8 & 45.6 & 29.0 \\
+raw pixels & 3072 & $\infty$ & 41.2 & 41.5 & 33.8 \\
+\bottomrule
+\end{tabular}

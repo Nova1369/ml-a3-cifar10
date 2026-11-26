@@ -1,0 +1,39 @@
+representation dae: train subset (10000, 1024), val (5000, 1024), test (10000, 1024)
+linear C=0.01   train 0.6987 val 0.4682 SV 0.859 (bounded 0.78) 11s status 0
+linear C=0.1    train 0.8517 val 0.4492 SV 0.830 (bounded 0.43) 15s status 0
+linear C=1      train 0.9621 val 0.4306 SV 0.810 (bounded 0.11) 31s status 1
+linear C=10     train 0.9965 val 0.4300 SV 0.805 (bounded 0.01) 36s status 1
+linear C=100    train 1.0000 val 0.4302 SV 0.806 (bounded 0.00) 36s status 1
+poly   C=0.01   train 0.4507 val 0.4036 SV 0.981 (bounded 0.99) 17s status 0
+poly   C=0.1    train 0.7011 val 0.4962 SV 0.938 (bounded 0.81) 13s status 0
+poly   C=1      train 0.9441 val 0.5164 SV 0.920 (bounded 0.27) 12s status 0
+poly   C=10     train 0.9979 val 0.5004 SV 0.918 (bounded 0.02) 13s status 0
+poly   C=100    train 1.0000 val 0.4958 SV 0.917 (bounded 0.00) 13s status 0
+rbf    C=0.01   train 0.3174 val 0.3060 SV 1.000 (bounded 1.00) 23s status 0
+rbf    C=0.1    train 0.4487 val 0.4014 SV 0.985 (bounded 0.99) 18s status 0
+rbf    C=1      train 0.7969 val 0.5126 SV 0.948 (bounded 0.79) 15s status 0
+rbf    C=10     train 0.9894 val 0.5254 SV 0.958 (bounded 0.06) 18s status 0
+rbf    C=100    train 1.0000 val 0.5170 SV 0.959 (bounded 0.00) 18s status 0
+picked rbf C=10 on val (0.5254)
+test accuracy 0.5338
+       cat-dog        conf 399 | pair test acc 0.658 | SV 0.94 bounded 0.02 | errors in margin 0.97 | sep 0.107 nn-same 0.576 | ovo diff 5.7e-04
+automobile-truck      conf 330 | pair test acc 0.772 | SV 0.88 bounded 0.00 | errors in margin 0.97 | sep 0.170 nn-same 0.675 | ovo diff 4.6e-04
+      bird-deer       conf 283 | pair test acc 0.712 | SV 0.83 bounded 0.13 | errors in margin 0.94 | sep 0.148 nn-same 0.617 | ovo diff 5.7e-04
+automobile-deer       conf  15 | pair test acc 0.942 | SV 0.48 bounded 0.00 | errors in margin 0.95 | sep 0.395 nn-same 0.760 | ovo diff 5.3e-04
+kmeans k= 5 val ARI 0.0554 NMI 0.0997 silhouette 0.050
+kmeans k=10 val ARI 0.0638 NMI 0.1159 silhouette -0.003
+kmeans k=15 val ARI 0.0555 NMI 0.1246 silhouette -0.006
+kmeans k=20 val ARI 0.0548 NMI 0.1264 silhouette -0.022
+kmeans k=30 val ARI 0.0492 NMI 0.1368 silhouette -0.028
+gmm    k= 5 val ARI 0.0564 NMI 0.1016 silhouette -0.030
+gmm    k=10 val ARI 0.0536 NMI 0.1119 silhouette -0.072
+gmm    k=15 val ARI 0.0500 NMI 0.1183 silhouette -0.086
+gmm    k=20 val ARI 0.0440 NMI 0.1185 silhouette -0.090
+gmm    k=30 val ARI 0.0359 NMI 0.1235 silhouette -0.100
+picked kmeans k=10 on val ARI
+test ARI 0.0600 NMI 0.1116
+  frog-horse           SVM pair acc 0.905 vs cluster TV 0.243
+  cat-horse            SVM pair acc 0.811 vs cluster TV 0.124
+  automobile-horse     SVM pair acc 0.929 vs cluster TV 0.362
+  automobile-cat       SVM pair acc 0.925 vs cluster TV 0.374
+  bird-horse           SVM pair acc 0.842 vs cluster TV 0.209

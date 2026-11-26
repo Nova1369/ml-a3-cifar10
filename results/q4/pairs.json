@@ -1,0 +1,292 @@
+{
+ "hard": [
+  {
+   "pair": [
+    "cat",
+    "dog"
+   ],
+   "confusions": 399,
+   "max_abs_diff_vs_ovo": 0.0005713437176027014,
+   "sv_frac": 0.935,
+   "bounded_frac_of_sv": 0.02085561497326203,
+   "train_acc": 0.9985,
+   "test_acc": 0.6585,
+   "err_inside_margin": 0.9692532942898975,
+   "separation": 0.10698134452104568,
+   "nn_same_class": 0.5755,
+   "sv_show": [
+    {
+     "cifar_train_idx": 24276,
+     "label": "cat",
+     "f": 0.2172001056529601,
+     "bounded": true
+    },
+    {
+     "cifar_train_idx": 18111,
+     "label": "cat",
+     "f": 0.4064562455725465,
+     "bounded": true
+    },
+    {
+     "cifar_train_idx": 28773,
+     "label": "cat",
+     "f": -0.4126432965181094,
+     "bounded": true
+    },
+    {
+     "cifar_train_idx": 49316,
+     "label": "dog",
+     "f": 0.02745682227770662,
+     "bounded": true
+    },
+    {
+     "cifar_train_idx": 17065,
+     "label": "dog",
+     "f": 0.2443810182251953,
+     "bounded": true
+    },
+    {
+     "cifar_train_idx": 260,
+     "label": "dog",
+     "f": -0.3019593264422751,
+     "bounded": true
+    }
+   ],
+   "test_show": [
+    {
+     "cifar_test_idx": 7804,
+     "label": "dog",
+     "f": -7.398906144418654e-05,
+     "pred": "dog"
+    },
+    {
+     "cifar_test_idx": 5303,
+     "label": "dog",
+     "f": -0.000139487678030549,
+     "pred": "dog"
+    },
+    {
+     "cifar_test_idx": 8337,
+     "label": "cat",
+     "f": 0.00035189417916148963,
+     "pred": "cat"
+    },
+    {
+     "cifar_test_idx": 6671,
+     "label": "dog",
+     "f": 0.000479108267176169,
+     "pred": "cat"
+    },
+    {
+     "cifar_test_idx": 916,
+     "label": "cat",
+     "f": -0.0005366532453946887,
+     "pred": "dog"
+    },
+    {
+     "cifar_test_idx": 991,
+     "label": "dog",
+     "f": -0.0007045156409524814,
+     "pred": "dog"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "automobile",
+    "truck"
+   ],
+   "confusions": 330,
+   "max_abs_diff_vs_ovo": 0.0004590868575900797,
+   "sv_frac": 0.8775,
+   "bounded_frac_of_sv": 0.0,
+   "train_acc": 1.0,
+   "test_acc": 0.772,
+   "err_inside_margin": 0.9736842105263158,
+   "separation": 0.1696956306695938,
+   "nn_same_class": 0.675,
+   "sv_show": [
+    {
+     "cifar_train_idx": 25046,
+     "label": "automobile",
+     "f": 0.9994881153110284,
+     "bounded": false
+    },
+    {
+     "cifar_train_idx": 30821,
+     "label": "automobile",
+     "f": 0.9995210778849375,
+     "bounded": false
+    },
+    {
+     "cifar_train_idx": 6534,
+     "label": "automobile",
+     "f": 0.9995229069507285,
+     "bounded": false
+    },
+    {
+     "cifar_train_idx": 37547,
+     "label": "truck",
+     "f": -0.9995314348952031,
+     "bounded": false
+    },
+    {
+     "cifar_train_idx": 30932,
+     "label": "truck",
+     "f": -0.9995349482304148,
+     "bounded": false
+    },
+    {
+     "cifar_train_idx": 44410,
+     "label": "truck",
+     "f": -0.9995385901594057,
+     "bounded": false
+    }
+   ],
+   "test_show": [
+    {
+     "cifar_test_idx": 1437,
+     "label": "automobile",
+     "f": 0.0006110439073002544,
+     "pred": "automobile"
+    },
+    {
+     "cifar_test_idx": 6672,
+     "label": "truck",
+     "f": -0.0006755511631691136,
+     "pred": "truck"
+    },
+    {
+     "cifar_test_idx": 8034,
+     "label": "truck",
+     "f": 0.000798569807698643,
+     "pred": "automobile"
+    },
+    {
+     "cifar_test_idx": 5214,
+     "label": "automobile",
+     "f": 0.0010098869437986518,
+     "pred": "automobile"
+    },
+    {
+     "cifar_test_idx": 9147,
+     "label": "truck",
+     "f": -0.0010896955800037272,
+     "pred": "truck"
+    },
+    {
+     "cifar_test_idx": 363,
+     "label": "automobile",
+     "f": 0.0011629547001165141,
+     "pred": "automobile"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "bird",
+    "deer"
+   ],
+   "confusions": 283,
+   "max_abs_diff_vs_ovo": 0.0005668974991468456,
+   "sv_frac": 0.8285,
+   "bounded_frac_of_sv": 0.12794206397103197,
+   "train_acc": 0.9855,
+   "test_acc": 0.712,
+   "err_inside_margin": 0.9409722222222222,
+   "separation": 0.14754849672317505,
+   "nn_same_class": 0.617,
+   "sv_show": [
+    {
+     "cifar_train_idx": 17826,
+     "label": "bird",
+     "f": 0.04364915860976093,
+     "bounded": true
+    },
+    {
+     "cifar_train_idx": 32723,
+     "label": "bird",
+     "f": -0.046152430996331706,
+     "bounded": true
+    },
+    {
+     "cifar_train_idx": 11882,
+     "label": "bird",
+     "f": -0.04856605071659237,
+     "bounded": true
+    },
+    {
+     "cifar_train_idx": 2695,
+     "label": "deer",
+     "f": 0.04829692488415083,
+     "bounded": true
+    },
+    {
+     "cifar_train_idx": 48731,
+     "label": "deer",
+     "f": -0.06797318491893922,
+     "bounded": true
+    },
+    {
+     "cifar_train_idx": 20116,
+     "label": "deer",
+     "f": -0.09441301773046928,
+     "bounded": true
+    }
+   ],
+   "test_show": [
+    {
+     "cifar_test_idx": 211,
+     "label": "deer",
+     "f": 0.00015469274506585418,
+     "pred": "bird"
+    },
+    {
+     "cifar_test_idx": 6260,
+     "label": "bird",
+     "f": -0.00039968802064038744,
+     "pred": "deer"
+    },
+    {
+     "cifar_test_idx": 2096,
+     "label": "bird",
+     "f": 0.0008071207773695521,
+     "pred": "bird"
+    },
+    {
+     "cifar_test_idx": 1723,
+     "label": "bird",
+     "f": -0.0017501549427761942,
+     "pred": "deer"
+    },
+    {
+     "cifar_test_idx": 8855,
+     "label": "deer",
+     "f": 0.002556287849343919,
+     "pred": "bird"
+    },
+    {
+     "cifar_test_idx": 8474,
+     "label": "deer",
+     "f": 0.003111873001365395,
+     "pred": "bird"
+    }
+   ]
+  }
+ ],
+ "easy": {
+  "pair": [
+   "automobile",
+   "deer"
+  ],
+  "confusions": 15,
+  "max_abs_diff_vs_ovo": 0.0005336967381712743,
+  "sv_frac": 0.48,
+  "bounded_frac_of_sv": 0.0,
+  "train_acc": 1.0,
+  "test_acc": 0.942,
+  "err_inside_margin": 0.9482758620689655,
+  "separation": 0.39548301696777344,
+  "nn_same_class": 0.76
+ }
+}

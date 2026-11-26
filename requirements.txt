@@ -1,0 +1,8 @@
+# versions the reported numbers were produced with (Python 3.13, CPU only)
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pyyaml==6.0.3

@@ -1,0 +1,35 @@
+{
+ "selected": "ae64",
+ "code_ch": 64,
+ "test_mse": 0.002238111702601115,
+ "test_psnr": 26.50118241930697,
+ "table": [
+  {
+   "name": "ae4",
+   "code_dim": 64,
+   "params": 343943,
+   "val_mse": 0.007799702199300131,
+   "val_psnr": 21.079219788056307,
+   "best_epoch": 20,
+   "final_train_mse": 0.007863696395523019
+  },
+  {
+   "name": "ae16",
+   "code_dim": 256,
+   "params": 347027,
+   "val_mse": 0.002686369832356771,
+   "val_psnr": 25.708341982587925,
+   "best_epoch": 19,
+   "final_train_mse": 0.002813844093721774
+  },
+  {
+   "name": "ae64",
+   "code_dim": 1024,
+   "params": 359363,
+   "val_mse": 0.0022304172515869142,
+   "val_psnr": 26.516138844357314,
+   "best_epoch": 19,
+   "final_train_mse": 0.0023493663588331805
+  }
+ ]
+}

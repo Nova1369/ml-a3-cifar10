@@ -1,0 +1,113 @@
+--- ae4: code 4x4x4 = 64 dims, 343,943 params, train noise 0.0
+[ae4] ep  1 train 0.01382 | val 0.00968 (20.14 dB)
+[ae4] ep  2 train 0.00942 | val 0.00897 (20.47 dB)
+[ae4] ep  3 train 0.00900 | val 0.00883 (20.54 dB)
+[ae4] ep  4 train 0.00875 | val 0.00849 (20.71 dB)
+[ae4] ep  5 train 0.00859 | val 0.00837 (20.77 dB)
+[ae4] ep  6 train 0.00848 | val 0.00859 (20.66 dB)
+[ae4] ep  7 train 0.00839 | val 0.00830 (20.81 dB)
+[ae4] ep  8 train 0.00832 | val 0.00813 (20.90 dB)
+[ae4] ep  9 train 0.00823 | val 0.00829 (20.82 dB)
+[ae4] ep 10 train 0.00819 | val 0.00875 (20.58 dB)
+[ae4] ep 11 train 0.00815 | val 0.00819 (20.87 dB)
+[ae4] ep 12 train 0.00810 | val 0.00811 (20.91 dB)
+[ae4] ep 13 train 0.00806 | val 0.00790 (21.03 dB)
+[ae4] ep 14 train 0.00801 | val 0.00796 (20.99 dB)
+[ae4] ep 15 train 0.00798 | val 0.00795 (21.00 dB)
+[ae4] ep 16 train 0.00794 | val 0.00784 (21.06 dB)
+[ae4] ep 17 train 0.00790 | val 0.00781 (21.08 dB)
+[ae4] ep 18 train 0.00790 | val 0.00781 (21.08 dB)
+[ae4] ep 19 train 0.00788 | val 0.00780 (21.08 dB)
+[ae4] ep 20 train 0.00786 | val 0.00780 (21.08 dB)
+--- ae16: code 16x4x4 = 256 dims, 347,027 params, train noise 0.0
+[ae16] ep  1 train 0.01229 | val 0.00783 (21.06 dB)
+[ae16] ep  2 train 0.00598 | val 0.00514 (22.89 dB)
+[ae16] ep  3 train 0.00453 | val 0.00410 (23.88 dB)
+[ae16] ep  4 train 0.00395 | val 0.00360 (24.44 dB)
+[ae16] ep  5 train 0.00364 | val 0.00343 (24.65 dB)
+[ae16] ep  6 train 0.00346 | val 0.00346 (24.60 dB)
+[ae16] ep  7 train 0.00329 | val 0.00330 (24.81 dB)
+[ae16] ep  8 train 0.00321 | val 0.00314 (25.03 dB)
+[ae16] ep  9 train 0.00313 | val 0.00309 (25.10 dB)
+[ae16] ep 10 train 0.00310 | val 0.00339 (24.70 dB)
+[ae16] ep 11 train 0.00306 | val 0.00346 (24.61 dB)
+[ae16] ep 12 train 0.00302 | val 0.00341 (24.68 dB)
+[ae16] ep 13 train 0.00298 | val 0.00278 (25.57 dB)
+[ae16] ep 14 train 0.00293 | val 0.00290 (25.37 dB)
+[ae16] ep 15 train 0.00291 | val 0.00286 (25.43 dB)
+[ae16] ep 16 train 0.00288 | val 0.00275 (25.61 dB)
+[ae16] ep 17 train 0.00285 | val 0.00270 (25.69 dB)
+[ae16] ep 18 train 0.00285 | val 0.00269 (25.70 dB)
+[ae16] ep 19 train 0.00283 | val 0.00269 (25.71 dB)
+[ae16] ep 20 train 0.00281 | val 0.00269 (25.70 dB)
+--- ae64: code 64x4x4 = 1024 dims, 359,363 params, train noise 0.0
+[ae64] ep  1 train 0.01303 | val 0.00813 (20.90 dB)
+[ae64] ep  2 train 0.00599 | val 0.00469 (23.29 dB)
+[ae64] ep  3 train 0.00430 | val 0.00393 (24.06 dB)
+[ae64] ep  4 train 0.00372 | val 0.00355 (24.50 dB)
+[ae64] ep  5 train 0.00347 | val 0.00319 (24.96 dB)
+[ae64] ep  6 train 0.00326 | val 0.00307 (25.13 dB)
+[ae64] ep  7 train 0.00312 | val 0.00321 (24.94 dB)
+[ae64] ep  8 train 0.00305 | val 0.00301 (25.21 dB)
+[ae64] ep  9 train 0.00294 | val 0.00291 (25.36 dB)
+[ae64] ep 10 train 0.00283 | val 0.00347 (24.59 dB)
+[ae64] ep 11 train 0.00275 | val 0.00305 (25.15 dB)
+[ae64] ep 12 train 0.00271 | val 0.00353 (24.53 dB)
+[ae64] ep 13 train 0.00265 | val 0.00259 (25.87 dB)
+[ae64] ep 14 train 0.00258 | val 0.00254 (25.95 dB)
+[ae64] ep 15 train 0.00251 | val 0.00261 (25.83 dB)
+[ae64] ep 16 train 0.00244 | val 0.00233 (26.33 dB)
+[ae64] ep 17 train 0.00240 | val 0.00225 (26.47 dB)
+[ae64] ep 18 train 0.00239 | val 0.00225 (26.48 dB)
+[ae64] ep 19 train 0.00237 | val 0.00223 (26.52 dB)
+[ae64] ep 20 train 0.00235 | val 0.00223 (26.51 dB)
+ae4      64 dims 343,943 params | val mse 0.00780 (21.08 dB) | train mse 0.00786
+ae16    256 dims 347,027 params | val mse 0.00269 (25.71 dB) | train mse 0.00281
+ae64   1024 dims 359,363 params | val mse 0.00223 (26.52 dB) | train mse 0.00235
+picked ae64 on val; test mse 0.00224 (26.50 dB)
+--- dae: code 64x4x4 = 1024 dims, 359,363 params, train noise 0.2
+[dae] ep  1 train 0.01437 | val 0.00944 (20.25 dB)
+[dae] ep  2 train 0.00763 | val 0.00670 (21.74 dB)
+[dae] ep  3 train 0.00632 | val 0.00584 (22.34 dB)
+[dae] ep  4 train 0.00580 | val 0.00545 (22.63 dB)
+[dae] ep  5 train 0.00550 | val 0.00527 (22.78 dB)
+[dae] ep  6 train 0.00533 | val 0.00513 (22.90 dB)
+[dae] ep  7 train 0.00519 | val 0.00515 (22.89 dB)
+[dae] ep  8 train 0.00512 | val 0.00584 (22.34 dB)
+[dae] ep  9 train 0.00504 | val 0.00478 (23.21 dB)
+[dae] ep 10 train 0.00498 | val 0.00483 (23.16 dB)
+[dae] ep 11 train 0.00492 | val 0.00493 (23.07 dB)
+[dae] ep 12 train 0.00486 | val 0.00482 (23.17 dB)
+[dae] ep 13 train 0.00482 | val 0.00466 (23.32 dB)
+[dae] ep 14 train 0.00473 | val 0.00463 (23.34 dB)
+[dae] ep 15 train 0.00468 | val 0.00459 (23.38 dB)
+[dae] ep 16 train 0.00463 | val 0.00452 (23.45 dB)
+[dae] ep 17 train 0.00459 | val 0.00446 (23.51 dB)
+[dae] ep 18 train 0.00459 | val 0.00445 (23.52 dB)
+[dae] ep 19 train 0.00457 | val 0.00444 (23.52 dB)
+[dae] ep 20 train 0.00456 | val 0.00445 (23.52 dB)
+CNN clean 0.7991 | AE(clean) 0.6686 (26.50 dB) | DAE(clean) 0.5495
+sigma 0.1: noisy 0.3819 (20.31 dB) | AE 0.6361 (24.73 dB) | DAE 0.5521 (24.26 dB) | recovered 0.41
+sigma 0.2: noisy 0.2021 (14.78 dB) | AE 0.5433 (21.79 dB) | DAE 0.5465 (23.52 dB) | recovered 0.58
+sigma 0.3: noisy 0.1585 (11.92 dB) | AE 0.4245 (19.34 dB) | DAE 0.4973 (21.48 dB) | recovered 0.53
+ae4          64d | test psnr 21.05 | linear 0.3651 (C=0.01) | knn 0.3876 (k=5)
+ae16        256d | test psnr 25.70 | linear 0.4231 (C=0.01) | knn 0.3204 (k=5)
+ae64       1024d | test psnr 26.50 | linear 0.5199 (C=0.1) | knn 0.3432 (k=5)
+dae        1024d | test psnr 24.16 | linear 0.5405 (C=0.1) | knn 0.4092 (k=5)
+random_enc 1024d | test psnr - | linear 0.4560 (C=0.01) | knn 0.2905 (k=5)
+pixels     3072d | test psnr - | linear 0.4151 (C=0.001) | knn 0.3376 (k=5)
+ae4 ep  1: val psnr 20.14 | val linear probe 0.3524
+ae4 ep  2: val psnr 20.47 | val linear probe 0.3562
+ae4 ep  5: val psnr 20.77 | val linear probe 0.3644
+ae4 ep 10: val psnr 20.58 | val linear probe 0.3666
+ae4 ep 20: val psnr 21.08 | val linear probe 0.3664
+ae16 ep  1: val psnr 21.06 | val linear probe 0.4316
+ae16 ep  2: val psnr 22.89 | val linear probe 0.4476
+ae16 ep  5: val psnr 24.65 | val linear probe 0.4206
+ae16 ep 10: val psnr 24.70 | val linear probe 0.4196
+ae16 ep 20: val psnr 25.70 | val linear probe 0.4166
+ae64 ep  1: val psnr 20.90 | val linear probe 0.5160
+ae64 ep  2: val psnr 23.29 | val linear probe 0.5264
+ae64 ep  5: val psnr 24.96 | val linear probe 0.5142
+ae64 ep 10: val psnr 24.59 | val linear probe 0.5138
+ae64 ep 20: val psnr 26.51 | val linear probe 0.5182

@@ -1,0 +1,9 @@
+\begin{tabular}{@{}llrcccccc@{}}
+\toprule
+Model & first layer & params & val @ LR $\{.5,1,2\}{\times}10^{-3}$ & LR & train & val & test \\
+\midrule
+Dense MLP & dense $3072{\to}512$ & 1.843M & 57.4/57.5/57.4 & 0.001 & 92.5$\pm$0.7 & 57.2$\pm$0.2 & 56.7$\pm$0.2 \\
+Local MLP & $5{\times}5{\times}3$ window, 3/pixel & 1.802M & 64.4/65.0/66.0 & 0.002 & 99.9$\pm$0.0 & 65.1$\pm$0.7 & 65.3$\pm$0.3 \\
+Rand-sparse MLP & 25 random pixels, 3/pixel & 1.802M & 56.8/57.5/58.8 & 0.002 & 99.9$\pm$0.0 & 58.8$\pm$0.1 & 58.8$\pm$0.6 \\
+\bottomrule
+\end{tabular}

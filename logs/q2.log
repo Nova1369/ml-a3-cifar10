@@ -1,0 +1,224 @@
+--- cnn_clean_lr0.0005_s26010: 1,843,495 params
+[cnn_clean_lr0.0005_s26010] ep  1 loss 1.386 | train 0.5654 | val 0.5536 (1.310) | 35s
+[cnn_clean_lr0.0005_s26010] ep  2 loss 0.853 | train 0.7618 | val 0.6952 (0.856) | 35s
+[cnn_clean_lr0.0005_s26010] ep  3 loss 0.620 | train 0.8166 | val 0.7104 (0.841) | 35s
+[cnn_clean_lr0.0005_s26010] ep  4 loss 0.458 | train 0.8656 | val 0.7208 (0.832) | 35s
+[cnn_clean_lr0.0005_s26010] ep  5 loss 0.313 | train 0.9444 | val 0.7396 (0.792) | 35s
+[cnn_clean_lr0.0005_s26010] ep  6 loss 0.196 | train 0.9650 | val 0.7318 (0.821) | 35s
+[cnn_clean_lr0.0005_s26010] ep  7 loss 0.109 | train 0.9860 | val 0.7362 (0.885) | 35s
+[cnn_clean_lr0.0005_s26010] ep  8 loss 0.056 | train 0.9988 | val 0.7472 (0.870) | 35s
+[cnn_clean_lr0.0005_s26010] ep  9 loss 0.030 | train 0.9998 | val 0.7488 (0.870) | 35s
+[cnn_clean_lr0.0005_s26010] ep 10 loss 0.019 | train 1.0000 | val 0.7492 (0.890) | 35s
+[cnn_clean_lr0.0005_s26010] ep 11 loss 0.014 | train 1.0000 | val 0.7496 (0.907) | 35s
+[cnn_clean_lr0.0005_s26010] ep 12 loss 0.012 | train 1.0000 | val 0.7492 (0.910) | 35s
+[cnn_clean_lr0.0005_s26010] ep 13 loss 0.011 | train 1.0000 | val 0.7512 (0.915) | 35s
+[cnn_clean_lr0.0005_s26010] ep 14 loss 0.010 | train 1.0000 | val 0.7520 (0.918) | 36s
+[cnn_clean_lr0.0005_s26010] ep 15 loss 0.010 | train 1.0000 | val 0.7494 (0.919) | 35s
+--- cnn_clean_lr0.001_s26010: 1,843,495 params
+[cnn_clean_lr0.001_s26010] ep  1 loss 1.298 | train 0.5472 | val 0.5354 (1.390) | 35s
+[cnn_clean_lr0.001_s26010] ep  2 loss 0.815 | train 0.7558 | val 0.7024 (0.844) | 35s
+[cnn_clean_lr0.001_s26010] ep  3 loss 0.587 | train 0.8198 | val 0.7210 (0.840) | 35s
+[cnn_clean_lr0.001_s26010] ep  4 loss 0.425 | train 0.8710 | val 0.7288 (0.811) | 35s
+[cnn_clean_lr0.001_s26010] ep  5 loss 0.285 | train 0.9452 | val 0.7550 (0.770) | 35s
+[cnn_clean_lr0.001_s26010] ep  6 loss 0.165 | train 0.9676 | val 0.7568 (0.811) | 36s
+[cnn_clean_lr0.001_s26010] ep  7 loss 0.081 | train 0.9940 | val 0.7660 (0.811) | 35s
+[cnn_clean_lr0.001_s26010] ep  8 loss 0.035 | train 0.9994 | val 0.7740 (0.853) | 35s
+[cnn_clean_lr0.001_s26010] ep  9 loss 0.015 | train 0.9998 | val 0.7770 (0.834) | 35s
+[cnn_clean_lr0.001_s26010] ep 10 loss 0.008 | train 1.0000 | val 0.7804 (0.851) | 35s
+[cnn_clean_lr0.001_s26010] ep 11 loss 0.006 | train 1.0000 | val 0.7796 (0.863) | 36s
+[cnn_clean_lr0.001_s26010] ep 12 loss 0.005 | train 1.0000 | val 0.7822 (0.869) | 35s
+[cnn_clean_lr0.001_s26010] ep 13 loss 0.005 | train 1.0000 | val 0.7824 (0.874) | 35s
+[cnn_clean_lr0.001_s26010] ep 14 loss 0.004 | train 1.0000 | val 0.7812 (0.876) | 35s
+[cnn_clean_lr0.001_s26010] ep 15 loss 0.004 | train 1.0000 | val 0.7814 (0.878) | 35s
+--- cnn_clean_lr0.002_s26010: 1,843,495 params
+[cnn_clean_lr0.002_s26010] ep  1 loss 1.236 | train 0.5582 | val 0.5530 (1.318) | 35s
+[cnn_clean_lr0.002_s26010] ep  2 loss 0.801 | train 0.7446 | val 0.6898 (0.857) | 35s
+[cnn_clean_lr0.002_s26010] ep  3 loss 0.578 | train 0.7906 | val 0.7092 (0.875) | 35s
+[cnn_clean_lr0.002_s26010] ep  4 loss 0.420 | train 0.8860 | val 0.7542 (0.739) | 35s
+[cnn_clean_lr0.002_s26010] ep  5 loss 0.280 | train 0.9390 | val 0.7622 (0.749) | 35s
+[cnn_clean_lr0.002_s26010] ep  6 loss 0.159 | train 0.9716 | val 0.7712 (0.780) | 35s
+[cnn_clean_lr0.002_s26010] ep  7 loss 0.074 | train 0.9876 | val 0.7776 (0.821) | 35s
+[cnn_clean_lr0.002_s26010] ep  8 loss 0.030 | train 0.9992 | val 0.7986 (0.781) | 36s
+[cnn_clean_lr0.002_s26010] ep  9 loss 0.011 | train 1.0000 | val 0.7986 (0.782) | 36s
+[cnn_clean_lr0.002_s26010] ep 10 loss 0.005 | train 1.0000 | val 0.7986 (0.796) | 35s
+[cnn_clean_lr0.002_s26010] ep 11 loss 0.004 | train 1.0000 | val 0.8012 (0.808) | 35s
+[cnn_clean_lr0.002_s26010] ep 12 loss 0.003 | train 1.0000 | val 0.8004 (0.811) | 35s
+[cnn_clean_lr0.002_s26010] ep 13 loss 0.003 | train 1.0000 | val 0.8008 (0.815) | 35s
+[cnn_clean_lr0.002_s26010] ep 14 loss 0.003 | train 1.0000 | val 0.7984 (0.818) | 35s
+[cnn_clean_lr0.002_s26010] ep 15 loss 0.003 | train 1.0000 | val 0.8004 (0.820) | 35s
+cnn: lr 0.002 (picked on clean val)
+--- cnn_clean_lr0.002_s26011: 1,843,495 params
+[cnn_clean_lr0.002_s26011] ep  1 loss 1.213 | train 0.6854 | val 0.6438 (1.010) | 35s
+[cnn_clean_lr0.002_s26011] ep  2 loss 0.755 | train 0.7994 | val 0.7296 (0.781) | 35s
+[cnn_clean_lr0.002_s26011] ep  3 loss 0.555 | train 0.8382 | val 0.7300 (0.775) | 35s
+[cnn_clean_lr0.002_s26011] ep  4 loss 0.406 | train 0.8616 | val 0.7274 (0.873) | 35s
+[cnn_clean_lr0.002_s26011] ep  5 loss 0.261 | train 0.9352 | val 0.7682 (0.761) | 35s
+[cnn_clean_lr0.002_s26011] ep  6 loss 0.154 | train 0.9716 | val 0.7766 (0.791) | 35s
+[cnn_clean_lr0.002_s26011] ep  7 loss 0.074 | train 0.9840 | val 0.7812 (0.818) | 35s
+[cnn_clean_lr0.002_s26011] ep  8 loss 0.028 | train 0.9998 | val 0.8054 (0.753) | 35s
+[cnn_clean_lr0.002_s26011] ep  9 loss 0.010 | train 1.0000 | val 0.8080 (0.759) | 36s
+[cnn_clean_lr0.002_s26011] ep 10 loss 0.005 | train 1.0000 | val 0.8108 (0.773) | 36s
+[cnn_clean_lr0.002_s26011] ep 11 loss 0.004 | train 1.0000 | val 0.8098 (0.782) | 35s
+[cnn_clean_lr0.002_s26011] ep 12 loss 0.003 | train 1.0000 | val 0.8102 (0.789) | 35s
+[cnn_clean_lr0.002_s26011] ep 13 loss 0.003 | train 1.0000 | val 0.8090 (0.793) | 36s
+[cnn_clean_lr0.002_s26011] ep 14 loss 0.003 | train 1.0000 | val 0.8100 (0.797) | 35s
+[cnn_clean_lr0.002_s26011] ep 15 loss 0.003 | train 1.0000 | val 0.8098 (0.798) | 35s
+--- cnn_perm_lr0.002_s26010: 1,843,495 params
+[cnn_perm_lr0.002_s26010] ep  1 loss 1.675 | train 0.4068 | val 0.4020 (1.651) | 35s
+[cnn_perm_lr0.002_s26010] ep  2 loss 1.361 | train 0.4630 | val 0.4094 (1.694) | 35s
+[cnn_perm_lr0.002_s26010] ep  3 loss 1.153 | train 0.6208 | val 0.4850 (1.457) | 35s
+[cnn_perm_lr0.002_s26010] ep  4 loss 0.953 | train 0.6594 | val 0.4756 (1.590) | 35s
+[cnn_perm_lr0.002_s26010] ep  5 loss 0.737 | train 0.7380 | val 0.4702 (1.712) | 35s
+[cnn_perm_lr0.002_s26010] ep  6 loss 0.495 | train 0.8614 | val 0.4888 (1.788) | 36s
+[cnn_perm_lr0.002_s26010] ep  7 loss 0.276 | train 0.8700 | val 0.4716 (2.250) | 35s
+[cnn_perm_lr0.002_s26010] ep  8 loss 0.128 | train 0.9878 | val 0.5046 (2.224) | 35s
+[cnn_perm_lr0.002_s26010] ep  9 loss 0.043 | train 0.9992 | val 0.5196 (2.308) | 35s
+[cnn_perm_lr0.002_s26010] ep 10 loss 0.015 | train 1.0000 | val 0.5144 (2.400) | 36s
+[cnn_perm_lr0.002_s26010] ep 11 loss 0.009 | train 1.0000 | val 0.5148 (2.459) | 35s
+[cnn_perm_lr0.002_s26010] ep 12 loss 0.007 | train 1.0000 | val 0.5148 (2.504) | 35s
+[cnn_perm_lr0.002_s26010] ep 13 loss 0.006 | train 1.0000 | val 0.5130 (2.524) | 35s
+[cnn_perm_lr0.002_s26010] ep 14 loss 0.005 | train 1.0000 | val 0.5134 (2.534) | 36s
+[cnn_perm_lr0.002_s26010] ep 15 loss 0.005 | train 1.0000 | val 0.5128 (2.531) | 35s
+--- cnn_perm_lr0.002_s26011: 1,843,495 params
+[cnn_perm_lr0.002_s26011] ep  1 loss 1.670 | train 0.4424 | val 0.4146 (1.646) | 34s
+[cnn_perm_lr0.002_s26011] ep  2 loss 1.344 | train 0.5768 | val 0.4770 (1.469) | 34s
+[cnn_perm_lr0.002_s26011] ep  3 loss 1.135 | train 0.6446 | val 0.4926 (1.450) | 34s
+[cnn_perm_lr0.002_s26011] ep  4 loss 0.943 | train 0.6788 | val 0.4546 (1.606) | 34s
+[cnn_perm_lr0.002_s26011] ep  5 loss 0.712 | train 0.7540 | val 0.4618 (1.845) | 34s
+[cnn_perm_lr0.002_s26011] ep  6 loss 0.475 | train 0.8822 | val 0.4930 (1.812) | 34s
+[cnn_perm_lr0.002_s26011] ep  7 loss 0.271 | train 0.8958 | val 0.4794 (2.288) | 34s
+[cnn_perm_lr0.002_s26011] ep  8 loss 0.113 | train 0.9904 | val 0.5026 (2.242) | 34s
+[cnn_perm_lr0.002_s26011] ep  9 loss 0.038 | train 0.9992 | val 0.5098 (2.393) | 34s
+[cnn_perm_lr0.002_s26011] ep 10 loss 0.014 | train 1.0000 | val 0.5180 (2.453) | 34s
+[cnn_perm_lr0.002_s26011] ep 11 loss 0.008 | train 1.0000 | val 0.5130 (2.499) | 34s
+[cnn_perm_lr0.002_s26011] ep 12 loss 0.006 | train 1.0000 | val 0.5150 (2.539) | 34s
+[cnn_perm_lr0.002_s26011] ep 13 loss 0.006 | train 1.0000 | val 0.5158 (2.562) | 34s
+[cnn_perm_lr0.002_s26011] ep 14 loss 0.005 | train 1.0000 | val 0.5170 (2.557) | 34s
+[cnn_perm_lr0.002_s26011] ep 15 loss 0.005 | train 1.0000 | val 0.5164 (2.565) | 35s
+--- cnn_patch_lr0.002_s26010: 1,843,495 params
+[cnn_patch_lr0.002_s26010] ep  1 loss 1.767 | train 0.3004 | val 0.2936 (2.395) | 35s
+[cnn_patch_lr0.002_s26010] ep  2 loss 1.509 | train 0.4656 | val 0.4548 (1.552) | 34s
+[cnn_patch_lr0.002_s26010] ep  3 loss 1.379 | train 0.4910 | val 0.4800 (1.432) | 34s
+[cnn_patch_lr0.002_s26010] ep  4 loss 1.308 | train 0.5314 | val 0.5180 (1.339) | 35s
+[cnn_patch_lr0.002_s26010] ep  5 loss 1.247 | train 0.5224 | val 0.5178 (1.346) | 35s
+[cnn_patch_lr0.002_s26010] ep  6 loss 1.198 | train 0.4716 | val 0.4572 (1.500) | 34s
+[cnn_patch_lr0.002_s26010] ep  7 loss 1.156 | train 0.5584 | val 0.5420 (1.260) | 35s
+[cnn_patch_lr0.002_s26010] ep  8 loss 1.117 | train 0.5648 | val 0.5450 (1.289) | 35s
+[cnn_patch_lr0.002_s26010] ep  9 loss 1.079 | train 0.6050 | val 0.5870 (1.170) | 35s
+[cnn_patch_lr0.002_s26010] ep 10 loss 1.043 | train 0.6138 | val 0.5952 (1.144) | 34s
+[cnn_patch_lr0.002_s26010] ep 11 loss 1.013 | train 0.6292 | val 0.6018 (1.099) | 35s
+[cnn_patch_lr0.002_s26010] ep 12 loss 0.983 | train 0.6446 | val 0.6186 (1.070) | 34s
+[cnn_patch_lr0.002_s26010] ep 13 loss 0.959 | train 0.6560 | val 0.6250 (1.039) | 35s
+[cnn_patch_lr0.002_s26010] ep 14 loss 0.947 | train 0.6596 | val 0.6310 (1.026) | 34s
+[cnn_patch_lr0.002_s26010] ep 15 loss 0.937 | train 0.6616 | val 0.6306 (1.023) | 34s
+--- cnn_block_lr0.002_s26010: 1,843,495 params
+[cnn_block_lr0.002_s26010] ep  1 loss 1.422 | train 0.4948 | val 0.4890 (1.491) | 35s
+[cnn_block_lr0.002_s26010] ep  2 loss 1.091 | train 0.6288 | val 0.5990 (1.144) | 35s
+[cnn_block_lr0.002_s26010] ep  3 loss 0.924 | train 0.7064 | val 0.6436 (1.042) | 35s
+[cnn_block_lr0.002_s26010] ep  4 loss 0.795 | train 0.7606 | val 0.6654 (0.956) | 35s
+[cnn_block_lr0.002_s26010] ep  5 loss 0.670 | train 0.7638 | val 0.6446 (1.041) | 35s
+[cnn_block_lr0.002_s26010] ep  6 loss 0.552 | train 0.8566 | val 0.6812 (0.954) | 35s
+[cnn_block_lr0.002_s26010] ep  7 loss 0.430 | train 0.8956 | val 0.6828 (0.971) | 35s
+[cnn_block_lr0.002_s26010] ep  8 loss 0.312 | train 0.9320 | val 0.6786 (1.007) | 35s
+[cnn_block_lr0.002_s26010] ep  9 loss 0.212 | train 0.9666 | val 0.6992 (0.979) | 35s
+[cnn_block_lr0.002_s26010] ep 10 loss 0.136 | train 0.9872 | val 0.7004 (0.988) | 35s
+[cnn_block_lr0.002_s26010] ep 11 loss 0.089 | train 0.9964 | val 0.7066 (0.982) | 35s
+[cnn_block_lr0.002_s26010] ep 12 loss 0.063 | train 0.9978 | val 0.7080 (0.995) | 35s
+[cnn_block_lr0.002_s26010] ep 13 loss 0.051 | train 0.9990 | val 0.7074 (1.001) | 35s
+[cnn_block_lr0.002_s26010] ep 14 loss 0.044 | train 0.9998 | val 0.7120 (1.003) | 35s
+[cnn_block_lr0.002_s26010] ep 15 loss 0.042 | train 0.9992 | val 0.7116 (1.000) | 35s
+mlp: lr 0.001 (picked on clean val)
+--- mlp_perm_lr0.001_s26010: 1,843,210 params
+[mlp_perm_lr0.001_s26010] ep  1 loss 1.666 | train 0.4584 | val 0.4508 (1.518) | 1s
+[mlp_perm_lr0.001_s26010] ep  2 loss 1.406 | train 0.5286 | val 0.4994 (1.406) | 1s
+[mlp_perm_lr0.001_s26010] ep  3 loss 1.272 | train 0.5790 | val 0.5226 (1.373) | 1s
+[mlp_perm_lr0.001_s26010] ep  4 loss 1.177 | train 0.6096 | val 0.5278 (1.330) | 1s
+[mlp_perm_lr0.001_s26010] ep  5 loss 1.082 | train 0.6646 | val 0.5430 (1.303) | 1s
+[mlp_perm_lr0.001_s26010] ep  6 loss 0.996 | train 0.6780 | val 0.5408 (1.328) | 1s
+[mlp_perm_lr0.001_s26010] ep  7 loss 0.905 | train 0.7438 | val 0.5538 (1.293) | 1s
+[mlp_perm_lr0.001_s26010] ep  8 loss 0.807 | train 0.7688 | val 0.5624 (1.300) | 1s
+[mlp_perm_lr0.001_s26010] ep  9 loss 0.707 | train 0.8078 | val 0.5630 (1.319) | 1s
+[mlp_perm_lr0.001_s26010] ep 10 loss 0.606 | train 0.8462 | val 0.5656 (1.340) | 1s
+[mlp_perm_lr0.001_s26010] ep 11 loss 0.508 | train 0.8880 | val 0.5594 (1.359) | 1s
+[mlp_perm_lr0.001_s26010] ep 12 loss 0.424 | train 0.9116 | val 0.5714 (1.371) | 1s
+[mlp_perm_lr0.001_s26010] ep 13 loss 0.362 | train 0.9284 | val 0.5632 (1.383) | 1s
+[mlp_perm_lr0.001_s26010] ep 14 loss 0.325 | train 0.9340 | val 0.5642 (1.399) | 1s
+[mlp_perm_lr0.001_s26010] ep 15 loss 0.309 | train 0.9364 | val 0.5654 (1.393) | 1s
+--- mlp_perm_lr0.001_s26011: 1,843,210 params
+[mlp_perm_lr0.001_s26011] ep  1 loss 1.673 | train 0.4698 | val 0.4540 (1.549) | 1s
+[mlp_perm_lr0.001_s26011] ep  2 loss 1.404 | train 0.5404 | val 0.4958 (1.412) | 1s
+[mlp_perm_lr0.001_s26011] ep  3 loss 1.268 | train 0.5980 | val 0.5284 (1.342) | 1s
+[mlp_perm_lr0.001_s26011] ep  4 loss 1.174 | train 0.6326 | val 0.5374 (1.316) | 1s
+[mlp_perm_lr0.001_s26011] ep  5 loss 1.083 | train 0.6552 | val 0.5336 (1.327) | 1s
+[mlp_perm_lr0.001_s26011] ep  6 loss 0.997 | train 0.6956 | val 0.5488 (1.294) | 1s
+[mlp_perm_lr0.001_s26011] ep  7 loss 0.905 | train 0.7342 | val 0.5512 (1.295) | 1s
+[mlp_perm_lr0.001_s26011] ep  8 loss 0.803 | train 0.7812 | val 0.5606 (1.296) | 1s
+[mlp_perm_lr0.001_s26011] ep  9 loss 0.707 | train 0.8118 | val 0.5506 (1.350) | 1s
+[mlp_perm_lr0.001_s26011] ep 10 loss 0.602 | train 0.8562 | val 0.5558 (1.329) | 1s
+[mlp_perm_lr0.001_s26011] ep 11 loss 0.505 | train 0.8832 | val 0.5612 (1.368) | 1s
+[mlp_perm_lr0.001_s26011] ep 12 loss 0.423 | train 0.9106 | val 0.5638 (1.369) | 1s
+[mlp_perm_lr0.001_s26011] ep 13 loss 0.362 | train 0.9322 | val 0.5708 (1.384) | 1s
+[mlp_perm_lr0.001_s26011] ep 14 loss 0.322 | train 0.9396 | val 0.5680 (1.387) | 1s
+[mlp_perm_lr0.001_s26011] ep 15 loss 0.306 | train 0.9402 | val 0.5640 (1.396) | 1s
+--- mlp_perm_lr0.001_s26012: 1,843,210 params
+[mlp_perm_lr0.001_s26012] ep  1 loss 1.665 | train 0.4922 | val 0.4626 (1.506) | 1s
+[mlp_perm_lr0.001_s26012] ep  2 loss 1.404 | train 0.5504 | val 0.4996 (1.403) | 1s
+[mlp_perm_lr0.001_s26012] ep  3 loss 1.265 | train 0.5858 | val 0.5150 (1.361) | 1s
+[mlp_perm_lr0.001_s26012] ep  4 loss 1.173 | train 0.6244 | val 0.5330 (1.327) | 1s
+[mlp_perm_lr0.001_s26012] ep  5 loss 1.081 | train 0.6552 | val 0.5406 (1.316) | 1s
+[mlp_perm_lr0.001_s26012] ep  6 loss 0.999 | train 0.6926 | val 0.5486 (1.299) | 1s
+[mlp_perm_lr0.001_s26012] ep  7 loss 0.903 | train 0.7396 | val 0.5592 (1.277) | 1s
+[mlp_perm_lr0.001_s26012] ep  8 loss 0.805 | train 0.7752 | val 0.5542 (1.320) | 1s
+[mlp_perm_lr0.001_s26012] ep  9 loss 0.703 | train 0.8234 | val 0.5618 (1.312) | 1s
+[mlp_perm_lr0.001_s26012] ep 10 loss 0.603 | train 0.8614 | val 0.5624 (1.319) | 1s
+[mlp_perm_lr0.001_s26012] ep 11 loss 0.499 | train 0.8850 | val 0.5660 (1.352) | 1s
+[mlp_perm_lr0.001_s26012] ep 12 loss 0.418 | train 0.9130 | val 0.5628 (1.377) | 1s
+[mlp_perm_lr0.001_s26012] ep 13 loss 0.360 | train 0.9290 | val 0.5640 (1.378) | 1s
+[mlp_perm_lr0.001_s26012] ep 14 loss 0.322 | train 0.9336 | val 0.5704 (1.388) | 1s
+[mlp_perm_lr0.001_s26012] ep 15 loss 0.307 | train 0.9360 | val 0.5686 (1.387) | 1s
+--- mlp_patch_lr0.001_s26010: 1,843,210 params
+[mlp_patch_lr0.001_s26010] ep  1 loss 2.018 | train 0.2586 | val 0.2592 (1.989) | 1s
+[mlp_patch_lr0.001_s26010] ep  2 loss 1.937 | train 0.2952 | val 0.3062 (1.918) | 1s
+[mlp_patch_lr0.001_s26010] ep  3 loss 1.890 | train 0.3094 | val 0.3104 (1.871) | 1s
+[mlp_patch_lr0.001_s26010] ep  4 loss 1.859 | train 0.3218 | val 0.3234 (1.839) | 1s
+[mlp_patch_lr0.001_s26010] ep  5 loss 1.830 | train 0.3288 | val 0.3302 (1.828) | 1s
+[mlp_patch_lr0.001_s26010] ep  6 loss 1.806 | train 0.3344 | val 0.3382 (1.809) | 1s
+[mlp_patch_lr0.001_s26010] ep  7 loss 1.788 | train 0.3502 | val 0.3398 (1.785) | 1s
+[mlp_patch_lr0.001_s26010] ep  8 loss 1.766 | train 0.3530 | val 0.3516 (1.769) | 1s
+[mlp_patch_lr0.001_s26010] ep  9 loss 1.749 | train 0.3584 | val 0.3608 (1.749) | 1s
+[mlp_patch_lr0.001_s26010] ep 10 loss 1.731 | train 0.3700 | val 0.3658 (1.740) | 1s
+[mlp_patch_lr0.001_s26010] ep 11 loss 1.718 | train 0.3738 | val 0.3694 (1.724) | 1s
+[mlp_patch_lr0.001_s26010] ep 12 loss 1.706 | train 0.3756 | val 0.3708 (1.717) | 1s
+[mlp_patch_lr0.001_s26010] ep 13 loss 1.692 | train 0.3848 | val 0.3776 (1.710) | 1s
+[mlp_patch_lr0.001_s26010] ep 14 loss 1.690 | train 0.3804 | val 0.3766 (1.705) | 1s
+[mlp_patch_lr0.001_s26010] ep 15 loss 1.685 | train 0.3812 | val 0.3758 (1.704) | 1s
+--- mlp_block_lr0.001_s26010: 1,843,210 params
+[mlp_block_lr0.001_s26010] ep  1 loss 1.689 | train 0.4422 | val 0.4392 (1.560) | 2s
+[mlp_block_lr0.001_s26010] ep  2 loss 1.451 | train 0.5222 | val 0.4962 (1.413) | 2s
+[mlp_block_lr0.001_s26010] ep  3 loss 1.347 | train 0.5484 | val 0.5056 (1.382) | 2s
+[mlp_block_lr0.001_s26010] ep  4 loss 1.272 | train 0.5670 | val 0.5166 (1.364) | 2s
+[mlp_block_lr0.001_s26010] ep  5 loss 1.209 | train 0.5924 | val 0.5368 (1.326) | 2s
+[mlp_block_lr0.001_s26010] ep  6 loss 1.153 | train 0.6170 | val 0.5452 (1.293) | 2s
+[mlp_block_lr0.001_s26010] ep  7 loss 1.099 | train 0.6364 | val 0.5572 (1.258) | 2s
+[mlp_block_lr0.001_s26010] ep  8 loss 1.041 | train 0.6706 | val 0.5614 (1.241) | 2s
+[mlp_block_lr0.001_s26010] ep  9 loss 0.982 | train 0.6900 | val 0.5618 (1.242) | 2s
+[mlp_block_lr0.001_s26010] ep 10 loss 0.926 | train 0.7128 | val 0.5718 (1.224) | 2s
+[mlp_block_lr0.001_s26010] ep 11 loss 0.871 | train 0.7348 | val 0.5712 (1.214) | 2s
+[mlp_block_lr0.001_s26010] ep 12 loss 0.817 | train 0.7572 | val 0.5794 (1.201) | 2s
+[mlp_block_lr0.001_s26010] ep 13 loss 0.778 | train 0.7700 | val 0.5866 (1.200) | 2s
+[mlp_block_lr0.001_s26010] ep 14 loss 0.752 | train 0.7734 | val 0.5828 (1.198) | 2s
+[mlp_block_lr0.001_s26010] ep 15 loss 0.740 | train 0.7734 | val 0.5844 (1.196) | 2s
+cnn clean test 0.8025 +- 0.0034 (n=2) | val 0.8012 | nll 0.815 ece 0.115 conf ok/wrong 0.949/0.774
+cnn perm  test 0.5175 +- 0.0008 (n=2) | val 0.5196 | nll 2.277 ece 0.303 conf ok/wrong 0.884/0.755
+cnn patch test 0.6327 +- 0.0000 (n=1) | val 0.6310 | nll 1.040 ece 0.015 conf ok/wrong 0.710/0.512
+cnn block test 0.7208 +- 0.0000 (n=1) | val 0.7120 | nll 0.992 ece 0.127 conf ok/wrong 0.901/0.709
+cnn trained clean, tested perm : acc 0.1074 conf 0.948 ece 0.841
+cnn trained clean, tested patch: acc 0.2627 conf 0.771 ece 0.508
+cnn trained clean, tested block: acc 0.3368 conf 0.847 ece 0.510
+mlp clean test 0.5674 +- 0.0025 (n=3) | val 0.5750 | nll 1.377 ece 0.147 conf ok/wrong 0.796/0.613
+mlp perm  test 0.5664 +- 0.0020 (n=3) | val 0.5714 | nll 1.386 ece 0.152 conf ok/wrong 0.796/0.613
+mlp patch test 0.3823 +- 0.0000 (n=1) | val 0.3776 | nll 1.706 ece 0.016 conf ok/wrong 0.415/0.336
+mlp block test 0.5840 +- 0.0000 (n=1) | val 0.5866 | nll 1.183 ece 0.054 conf ok/wrong 0.721/0.521
+mlp trained clean, tested perm : acc 0.1525 conf 0.677 ece 0.525
+mlp trained clean, tested patch: acc 0.2003 conf 0.614 ece 0.413
+mlp trained clean, tested block: acc 0.5072 conf 0.685 ece 0.178

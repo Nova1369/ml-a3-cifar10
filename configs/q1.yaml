@@ -1,0 +1,15 @@
+# Q1(a): dense, local and rand MLP (see assignment3.py), all use the classifier settings from common.yaml
+# what I expect (written before training local and rand):
+#   no locality prior   -> local better than dense and rand, rand not better than dense
+#   too many weights    -> local and rand about the same, both better than dense
+#   not enough capacity -> dense can't fit the train set
+q1a:
+  seeds: [0, 1, 2]           # added to the seed. seed 0 is also the one used for the lr search
+
+# Q1(b): memorisation with wrong labels, dense MLP from Q1(a)
+q1b:
+  subset: 10000              # stratified subset of the 45k train images
+  noise_rates: [0.0, 0.4, 1.0]   # 1.0 = all labels random
+  epochs: 150
+  batch_size: 128
+  lr: 0.001                  # Adam, constant lr, no weight decay

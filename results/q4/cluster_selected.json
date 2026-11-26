@@ -1,0 +1,522 @@
+{
+ "selected": {
+  "method": "kmeans",
+  "k": 10,
+  "val_ari": 0.06377845662000578,
+  "val_nmi": 0.11589182945336743,
+  "val_silhouette": -0.0028499553445726633
+ },
+ "sweep": [
+  {
+   "method": "kmeans",
+   "k": 5,
+   "val_ari": 0.055408970284237094,
+   "val_nmi": 0.09965804722697505,
+   "val_silhouette": 0.050246305763721466
+  },
+  {
+   "method": "kmeans",
+   "k": 10,
+   "val_ari": 0.06377845662000578,
+   "val_nmi": 0.11589182945336743,
+   "val_silhouette": -0.0028499553445726633
+  },
+  {
+   "method": "kmeans",
+   "k": 15,
+   "val_ari": 0.0554879783438424,
+   "val_nmi": 0.12457112239758154,
+   "val_silhouette": -0.006377530284225941
+  },
+  {
+   "method": "kmeans",
+   "k": 20,
+   "val_ari": 0.05480231164765153,
+   "val_nmi": 0.12639113895838575,
+   "val_silhouette": -0.02158111147582531
+  },
+  {
+   "method": "kmeans",
+   "k": 30,
+   "val_ari": 0.04920391209040913,
+   "val_nmi": 0.1368138218024885,
+   "val_silhouette": -0.02803649939596653
+  },
+  {
+   "method": "gmm",
+   "k": 5,
+   "val_ari": 0.05636267499107996,
+   "val_nmi": 0.10156620886065769,
+   "val_silhouette": -0.03006744384765625
+  },
+  {
+   "method": "gmm",
+   "k": 10,
+   "val_ari": 0.05358322899084498,
+   "val_nmi": 0.11188624251046073,
+   "val_silhouette": -0.0722050666809082
+  },
+  {
+   "method": "gmm",
+   "k": 15,
+   "val_ari": 0.05004060536900031,
+   "val_nmi": 0.11834649172233713,
+   "val_silhouette": -0.08602980524301529
+  },
+  {
+   "method": "gmm",
+   "k": 20,
+   "val_ari": 0.044042173221054894,
+   "val_nmi": 0.11854149999480762,
+   "val_silhouette": -0.0900176614522934
+  },
+  {
+   "method": "gmm",
+   "k": 30,
+   "val_ari": 0.03585135655794727,
+   "val_nmi": 0.12350583482558464,
+   "val_silhouette": -0.09979768842458725
+  }
+ ],
+ "test_ari": 0.059998765083571104,
+ "test_nmi": 0.11164088557501746,
+ "contingency": [
+  [
+   104,
+   341,
+   60,
+   63,
+   33,
+   45,
+   31,
+   78,
+   262,
+   370
+  ],
+  [
+   27,
+   92,
+   105,
+   118,
+   140,
+   142,
+   242,
+   139,
+   7,
+   70
+  ],
+  [
+   91,
+   77,
+   26,
+   19,
+   13,
+   16,
+   5,
+   97,
+   146,
+   200
+  ],
+  [
+   96,
+   78,
+   347,
+   240,
+   456,
+   196,
+   301,
+   226,
+   115,
+   71
+  ],
+  [
+   151,
+   80,
+   208,
+   221,
+   189,
+   228,
+   155,
+   227,
+   79,
+   74
+  ],
+  [
+   12,
+   59,
+   40,
+   71,
+   30,
+   36,
+   76,
+   32,
+   9,
+   10
+  ],
+  [
+   372,
+   24,
+   93,
+   20,
+   29,
+   19,
+   6,
+   24,
+   278,
+   36
+  ],
+  [
+   73,
+   43,
+   26,
+   26,
+   2,
+   14,
+   22,
+   15,
+   14,
+   24
+  ],
+  [
+   30,
+   136,
+   69,
+   169,
+   88,
+   269,
+   111,
+   125,
+   77,
+   56
+  ],
+  [
+   44,
+   70,
+   26,
+   53,
+   20,
+   35,
+   51,
+   37,
+   13,
+   89
+  ]
+ ],
+ "pairs": [
+  {
+   "pair": "frog-horse",
+   "svm_pair_acc": 0.905,
+   "cluster_tv": 0.243,
+   "disagreement": 0.5670000000000001,
+   "pair_ari": 0.01657651453785024
+  },
+  {
+   "pair": "cat-horse",
+   "svm_pair_acc": 0.811,
+   "cluster_tv": 0.124,
+   "disagreement": 0.4980000000000001,
+   "pair_ari": 0.0045759417686142495
+  },
+  {
+   "pair": "automobile-horse",
+   "svm_pair_acc": 0.9295,
+   "cluster_tv": 0.3620000000000001,
+   "disagreement": 0.4969999999999999,
+   "pair_ari": 0.05819178277411711
+  },
+  {
+   "pair": "automobile-cat",
+   "svm_pair_acc": 0.925,
+   "cluster_tv": 0.37400000000000005,
+   "disagreement": 0.47600000000000003,
+   "pair_ari": 0.06382780783003238
+  },
+  {
+   "pair": "bird-horse",
+   "svm_pair_acc": 0.8415,
+   "cluster_tv": 0.209,
+   "disagreement": 0.4740000000000001,
+   "pair_ari": 0.014042623782725836
+  },
+  {
+   "pair": "dog-horse",
+   "svm_pair_acc": 0.8075,
+   "cluster_tv": 0.152,
+   "disagreement": 0.46299999999999997,
+   "pair_ari": 0.013847076879241015
+  },
+  {
+   "pair": "ship-truck",
+   "svm_pair_acc": 0.877,
+   "cluster_tv": 0.312,
+   "disagreement": 0.442,
+   "pair_ari": 0.04190795083706529
+  },
+  {
+   "pair": "dog-frog",
+   "svm_pair_acc": 0.854,
+   "cluster_tv": 0.269,
+   "disagreement": 0.43899999999999995,
+   "pair_ari": 0.026061419563603902
+  },
+  {
+   "pair": "automobile-dog",
+   "svm_pair_acc": 0.943,
+   "cluster_tv": 0.449,
+   "disagreement": 0.4369999999999999,
+   "pair_ari": 0.07419307401589807
+  },
+  {
+   "pair": "deer-horse",
+   "svm_pair_acc": 0.8275,
+   "cluster_tv": 0.236,
+   "disagreement": 0.41900000000000004,
+   "pair_ari": 0.03186513652668865
+  },
+  {
+   "pair": "automobile-frog",
+   "svm_pair_acc": 0.9415,
+   "cluster_tv": 0.4650000000000001,
+   "disagreement": 0.4179999999999999,
+   "pair_ari": 0.08980459505706134
+  },
+  {
+   "pair": "cat-frog",
+   "svm_pair_acc": 0.8005,
+   "cluster_tv": 0.19,
+   "disagreement": 0.411,
+   "pair_ari": 0.013321343494118383
+  },
+  {
+   "pair": "automobile-ship",
+   "svm_pair_acc": 0.885,
+   "cluster_tv": 0.3600000000000001,
+   "disagreement": 0.4099999999999999,
+   "pair_ari": 0.04628976796010274
+  },
+  {
+   "pair": "deer-frog",
+   "svm_pair_acc": 0.81,
+   "cluster_tv": 0.222,
+   "disagreement": 0.39800000000000013,
+   "pair_ari": 0.019333458020327706
+  },
+  {
+   "pair": "bird-frog",
+   "svm_pair_acc": 0.818,
+   "cluster_tv": 0.24,
+   "disagreement": 0.3959999999999999,
+   "pair_ari": 0.017322999163370423
+  },
+  {
+   "pair": "automobile-bird",
+   "svm_pair_acc": 0.929,
+   "cluster_tv": 0.479,
+   "disagreement": 0.3790000000000001,
+   "pair_ari": 0.0903717994719049
+  },
+  {
+   "pair": "horse-ship",
+   "svm_pair_acc": 0.931,
+   "cluster_tv": 0.48700000000000004,
+   "disagreement": 0.37500000000000006,
+   "pair_ari": 0.07711797990067505
+  },
+  {
+   "pair": "airplane-horse",
+   "svm_pair_acc": 0.9025,
+   "cluster_tv": 0.439,
+   "disagreement": 0.36599999999999994,
+   "pair_ari": 0.08414431384616158
+  },
+  {
+   "pair": "automobile-truck",
+   "svm_pair_acc": 0.772,
+   "cluster_tv": 0.183,
+   "disagreement": 0.36100000000000004,
+   "pair_ari": 0.012295000488951767
+  },
+  {
+   "pair": "airplane-ship",
+   "svm_pair_acc": 0.8135,
+   "cluster_tv": 0.279,
+   "disagreement": 0.348,
+   "pair_ari": 0.023917608069169243
+  },
+  {
+   "pair": "automobile-deer",
+   "svm_pair_acc": 0.942,
+   "cluster_tv": 0.54,
+   "disagreement": 0.34399999999999986,
+   "pair_ari": 0.13095754110562824
+  },
+  {
+   "pair": "bird-cat",
+   "svm_pair_acc": 0.764,
+   "cluster_tv": 0.187,
+   "disagreement": 0.341,
+   "pair_ari": 0.01361441316246657
+  },
+  {
+   "pair": "deer-dog",
+   "svm_pair_acc": 0.804,
+   "cluster_tv": 0.27,
+   "disagreement": 0.3380000000000001,
+   "pair_ari": 0.0505174563396007
+  },
+  {
+   "pair": "cat-deer",
+   "svm_pair_acc": 0.7895,
+   "cluster_tv": 0.247,
+   "disagreement": 0.33199999999999996,
+   "pair_ari": 0.028770048764051568
+  },
+  {
+   "pair": "airplane-automobile",
+   "svm_pair_acc": 0.905,
+   "cluster_tv": 0.48100000000000004,
+   "disagreement": 0.329,
+   "pair_ari": 0.100261316903322
+  },
+  {
+   "pair": "horse-truck",
+   "svm_pair_acc": 0.888,
+   "cluster_tv": 0.46799999999999997,
+   "disagreement": 0.30800000000000005,
+   "pair_ari": 0.07732870414298323
+  },
+  {
+   "pair": "bird-ship",
+   "svm_pair_acc": 0.91,
+   "cluster_tv": 0.5149999999999999,
+   "disagreement": 0.30500000000000016,
+   "pair_ari": 0.08464095312462377
+  },
+  {
+   "pair": "bird-dog",
+   "svm_pair_acc": 0.7825,
+   "cluster_tv": 0.26599999999999996,
+   "disagreement": 0.299,
+   "pair_ari": 0.034508256530362984
+  },
+  {
+   "pair": "bird-truck",
+   "svm_pair_acc": 0.92,
+   "cluster_tv": 0.5469999999999999,
+   "disagreement": 0.29300000000000015,
+   "pair_ari": 0.11425238834262502
+  },
+  {
+   "pair": "airplane-frog",
+   "svm_pair_acc": 0.9265,
+   "cluster_tv": 0.576,
+   "disagreement": 0.277,
+   "pair_ari": 0.12336824781003311
+  },
+  {
+   "pair": "airplane-dog",
+   "svm_pair_acc": 0.9095,
+   "cluster_tv": 0.5549999999999999,
+   "disagreement": 0.264,
+   "pair_ari": 0.1112970017431092
+  },
+  {
+   "pair": "airplane-truck",
+   "svm_pair_acc": 0.876,
+   "cluster_tv": 0.48900000000000005,
+   "disagreement": 0.26299999999999996,
+   "pair_ari": 0.10375852716251883
+  },
+  {
+   "pair": "bird-deer",
+   "svm_pair_acc": 0.712,
+   "cluster_tv": 0.16300000000000003,
+   "disagreement": 0.2609999999999999,
+   "pair_ari": 0.009003537614317941
+  },
+  {
+   "pair": "airplane-cat",
+   "svm_pair_acc": 0.885,
+   "cluster_tv": 0.512,
+   "disagreement": 0.258,
+   "pair_ari": 0.09410311700676476
+  },
+  {
+   "pair": "frog-truck",
+   "svm_pair_acc": 0.9275,
+   "cluster_tv": 0.604,
+   "disagreement": 0.251,
+   "pair_ari": 0.12510497303205456
+  },
+  {
+   "pair": "dog-ship",
+   "svm_pair_acc": 0.928,
+   "cluster_tv": 0.606,
+   "disagreement": 0.2500000000000001,
+   "pair_ari": 0.10729592115806486
+  },
+  {
+   "pair": "cat-ship",
+   "svm_pair_acc": 0.9165,
+   "cluster_tv": 0.5840000000000001,
+   "disagreement": 0.2489999999999999,
+   "pair_ari": 0.09143855964557834
+  },
+  {
+   "pair": "frog-ship",
+   "svm_pair_acc": 0.9455,
+   "cluster_tv": 0.644,
+   "disagreement": 0.247,
+   "pair_ari": 0.1242272474467741
+  },
+  {
+   "pair": "dog-truck",
+   "svm_pair_acc": 0.9185,
+   "cluster_tv": 0.5900000000000001,
+   "disagreement": 0.2469999999999999,
+   "pair_ari": 0.11591595936065255
+  },
+  {
+   "pair": "cat-truck",
+   "svm_pair_acc": 0.891,
+   "cluster_tv": 0.54,
+   "disagreement": 0.242,
+   "pair_ari": 0.09798380750022274
+  },
+  {
+   "pair": "deer-truck",
+   "svm_pair_acc": 0.923,
+   "cluster_tv": 0.622,
+   "disagreement": 0.2240000000000001,
+   "pair_ari": 0.16009668584994402
+  },
+  {
+   "pair": "airplane-bird",
+   "svm_pair_acc": 0.837,
+   "cluster_tv": 0.453,
+   "disagreement": 0.22099999999999992,
+   "pair_ari": 0.07981056311854452
+  },
+  {
+   "pair": "deer-ship",
+   "svm_pair_acc": 0.9095,
+   "cluster_tv": 0.6229999999999999,
+   "disagreement": 0.19600000000000006,
+   "pair_ari": 0.13875766708048953
+  },
+  {
+   "pair": "cat-dog",
+   "svm_pair_acc": 0.6585,
+   "cluster_tv": 0.131,
+   "disagreement": 0.18599999999999994,
+   "pair_ari": 0.006470534548681953
+  },
+  {
+   "pair": "airplane-deer",
+   "svm_pair_acc": 0.8825,
+   "cluster_tv": 0.5870000000000001,
+   "disagreement": 0.17799999999999983,
+   "pair_ari": 0.14022858935889052
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+q3:
+  code_channels: [4, 16, 64]   # code = c x 4 x 4 -> 64, 256, 1024 numbers (2%, 8%, 33% of 3072)
+  epochs: 20                   # same for all AEs and the DAE
+  batch_size: 128
+  lr: 0.001                    # Adam with cosine decay
+  noise_sigma: 0.2             # (b) gaussian noise on [0,1] images, clipped
+  eval_sigmas: [0.1, 0.2, 0.3] # (b) noise levels for testing, the DAE is only trained with 0.2
+  snapshot_epochs: [1, 2, 5, 10, 20] # (c) save the encoder at these epochs
+  probe_C: [0.001, 0.01, 0.1, 1.0]   # (c) logistic regression C, picked on val
+  knn_k: [5, 20]               # (c) k for kNN, picked on val

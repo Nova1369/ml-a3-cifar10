@@ -1,0 +1,21 @@
+# Q2 fairness criterion (written before training any Q2 model):
+#  1. same number of params: CNN 1,843,495 vs MLP 1,843,210 (the MLP is the dense MLP from Q1a),
+#     the fc width of the CNN (849) is only chosen to get this
+#  2. same data and normalisation, no augmentation
+#  3. same training settings (common.yaml -> classifier)
+#  4. same lr search on val
+#  5. same checkpoint rule (best val epoch), test set used once at the end
+#  compute is not matched, the CNN needs about 6.6x more multiply-adds per image (12.07M vs 1.84M)
+#  the shuffled versions use the lr that was picked on clean data
+#
+# what I expect (written before the perm / patch / block runs):
+#  (b) MLP stays the same apart from seed noise, permuting the inputs only permutes the rows of
+#      the first weight matrix. CNN loses most of its advantage and ends near or below the MLP,
+#      because the 3x3 filters and the pooling now mix pixels that don't belong together.
+#  (c) if the CNN mostly uses local structure (E1): patch shuffle should hurt it a little and
+#      in-block shuffle a lot. if it mostly uses the global layout (E2): the other way round.
+q2:
+  patch: 8                       # (c) 8x8 patches
+  block: 4                       # (c) 4x4 blocks
+  mlp_seeds: [0, 1, 2]           # for clean (= the Q1a runs) and perm. patch and block only use seed 0
+  cnn_seeds: [0, 1]              # same for the CNN, it is slower so only 2 seeds

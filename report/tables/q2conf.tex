@@ -1,0 +1,13 @@
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+model & test cond. & acc & NLL & ECE & conf$_\checkmark$ & conf$_\times$ & err$_{>.9}$ \\
+\midrule
+CNN & clean & 79.9 & 0.82 & 11.5 & 94.9 & 77.4 & 7.4 \\
+CNN & patch & 63.3 & 1.04 & 1.5 & 71.0 & 51.2 & 1.0 \\
+CNN & in-block & 72.1 & 0.99 & 12.7 & 90.1 & 70.9 & 6.7 \\
+CNN$_\text{clean}$ & on patch & 26.3 & 4.51 & 50.8 & 81.9 & 75.4 & 25.3 \\
+CNN$_\text{clean}$ & on in-block & 33.7 & 4.69 & 51.0 & 89.3 & 82.4 & 33.6 \\
+MLP & clean & 57.0 & 1.38 & 14.7 & 79.6 & 61.3 & 4.3 \\
+MLP & patch & 38.2 & 1.71 & 1.6 & 41.5 & 33.6 & 0.0 \\
+\bottomrule
+\end{tabular}

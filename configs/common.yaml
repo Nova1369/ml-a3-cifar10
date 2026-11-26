@@ -1,0 +1,14 @@
+# settings used by all scripts
+roll_number: M26MAC010      # seed = 26010 (the digits)
+data_root: data             # folder with cifar-10-batches-py/
+n_val: 5000
+threads: 1                  # torch threads. results were made with 1, other values change the numbers slightly
+
+# training settings for all classifiers in Q1(a) and Q2
+classifier:
+  epochs: 15
+  batch_size: 256
+  weight_decay: 0.01        # AdamW
+  warmup_epochs: 1          # then cosine decay to 0
+  lr_grid: [0.0005, 0.001, 0.002]   # same lr search for every model, picked on val
+  train_eval_size: 5000     # fixed train images used for the train accuracy curve

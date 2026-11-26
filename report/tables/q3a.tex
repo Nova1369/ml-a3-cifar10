@@ -1,0 +1,10 @@
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+model & code dims & params & train & val & val PSNR \\
+ & (\% of input) & & MSE$\times10^3$ & MSE$\times10^3$ & (dB) \\
+\midrule
+AE-64 & 64 (2\%) & 343,943 & 7.86 & 7.80 & 21.08 \\
+AE-256 & 256 (8\%) & 347,027 & 2.81 & 2.69 & 25.71 \\
+AE-1024$^\star$ & 1024 (33\%) & 359,363 & 2.35 & 2.23 & 26.52 \\
+\bottomrule
+\end{tabular}
